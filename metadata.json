@@ -1,0 +1,5 @@
+
+{
+  "name": "Capítulo 3: Aprender dos parámetros: pendiente y sesgo",
+  "description": "Explorador interactivo para entender el aprendizaje de la pendiente (m) y el sesgo (b) mediante el descenso de gradiente en 3D. Del libro: De una recta al deep learning ¿Cómo aprenden las redes neuronales?"
+}
